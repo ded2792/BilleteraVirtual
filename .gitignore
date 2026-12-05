@@ -1,0 +1,12 @@
+# Compilación
+*.exe
+*.o
+bin/
+obj/
+
+# Datos generados al ejecutar el programa
+*.dat
+
+# Archivos personales de Code::Blocks
+*.layout
+*.depend
